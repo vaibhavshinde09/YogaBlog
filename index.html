@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PranaFlow | The Complete Yoga Journey</title>
+    <style>
+        :root {
+            --sage: #7d907d;
+            --earth: #a68b6d;
+            --sand: #f4eee1;
+            --cream: #faf9f6;
+            --charcoal: #2d3436;
+            --white: #ffffff;
+        }
+
+        html { scroll-behavior: smooth; }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        
+        body { 
+            background-color: var(--cream); 
+            color: var(--charcoal); 
+            line-height: 1.8;
+            font-family: 'Segoe UI', Roboto, sans-serif;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1rem 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+        }
+
+        .logo { font-size: 1.6rem; font-weight: bold; color: var(--sage); text-decoration: none; letter-spacing: 1px; }
+        .nav-links { list-style: none; display: flex; gap: 2rem; }
+        .nav-links a { text-decoration: none; color: var(--charcoal); font-weight: 500; transition: 0.3s; }
+        .nav-links a:hover { color: var(--sage); }
+
+        /* Hero Section */
+        .hero {
+            height: 80vh;
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+                        url('https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&q=80&w=1600') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero h1 { font-size: 3.5rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.2rem; max-width: 700px; }
+
+        /* Section Settings */
+        section { padding: 80px 10%; }
+        .section-title { text-align: center; font-size: 2.5rem; color: var(--sage); margin-bottom: 50px; }
+
+        /* Philosophy Grid */
+        .philosophy-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .limb-card {
+            background: var(--white);
+            padding: 25px;
+            border-left: 4px solid var(--earth);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+        }
+
+        /* Video Section Styling */
+        .video-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            align-items: center;
+            background: var(--white);
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .iframe-wrapper {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        .iframe-wrapper iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+        /* Practice Cards */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: var(--white); border-radius: 15px; overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05); }
+        .card-content { padding: 25px; }
+
+        footer { background: var(--charcoal); color: white; padding: 40px; text-align: center; }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            section { padding: 60px 5%; }
+            .hero h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">PRANAFLOW</a>
+        <ul class="nav-links">
+            <li><a href="#philosophy">8 Limbs</a></li>
+            <li><a href="#practices">Practices</a></li>
+            <li><a href="#expert">Expert Guide</a></li>
+            <li><a href="#lifestyle">Lifestyle</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <h1>The Path to Inner Peace</h1>
+        <p>A holistic guide to Yoga philosophy, physical practice, and mindful living.</p>
+    </header>
+
+    <section id="philosophy">
+        <h2 class="section-title">The Eight-Fold Path</h2>
+        <div class="philosophy-grid">
+            <div class="limb-card"><h3>1. Yama</h3><p>Ethical standards and integrity.</p></div>
+            <div class="limb-card"><h3>2. Niyama</h3><p>Self-discipline and spiritual observances.</p></div>
+            <div class="limb-card"><h3>3. Asana</h3><p>The physical postures of yoga.</p></div>
+            <div class="limb-card"><h3>4. Pranayama</h3><p>Mastery of the breath.</p></div>
+            <div class="limb-card"><h3>5. Pratyahara</h3><p>Withdrawal from sensory distractions.</p></div>
+            <div class="limb-card"><h3>6. Dharana</h3><p>Concentration and focus.</p></div>
+            <div class="limb-card"><h3>7. Dhyana</h3><p>The uninterrupted flow of meditation.</p></div>
+            <div class="limb-card"><h3>8. Samadhi</h3><p>State of ecstasy and enlightenment.</p></div>
+        </div>
+    </section>
+
+    <section id="practices" style="background: var(--sand);">
+        <h2 class="section-title">Daily Practice</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-content">
+                    <h3>Sun Salutation</h3>
+                    <p>A sequence of 12 powerful yoga poses that provides a great cardiovascular workout.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Kapalbhati</h3>
+                    <p>A rapid breathing technique that cleanses the frontal brain and improves digestion.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Anulom Vilom</h3>
+                    <p>Alternate nostril breathing to balance the nervous system and reduce anxiety.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="expert">
+        <h2 class="section-title">Expert Guidance</h2>
+        <div class="video-container">
+            <div class="iframe-wrapper">
+                <iframe 
+                    src="https://www.youtube.com/embed/ZNQoQXU_CN4" 
+                    title="Swami Ramdev Yoga"
+                    allowfullscreen>
+                </iframe>
+            </div>
+            <div>
+                <h3 style="color: var(--sage); margin-bottom: 1rem;">Swami Ramdev: 12 Daily Asanas</h3>
+                <p>Follow along with <strong>Swami Ramdev</strong> as he demonstrates the foundational asanas for total body health. This routine is specifically designed to improve immunity, flexibility, and internal organ function.</p>
+                <p style="margin-top: 1rem; font-style: italic;">"Yoga is not a workout, it is a work-in."</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="lifestyle" style="background: var(--white);">
+        <h2 class="section-title">Yogic Lifestyle</h2>
+        <div class="grid">
+            <div class="card">
+                <div class="card-content">
+                    <h3>Mindful Eating</h3>
+                    <p>Focus on Sattvic foods—fresh, light, and nourishing—to maintain high energy levels.</p>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-content">
+                    <h3>Quality Sleep</h3>
+                    <p>The importance of resting the body to allow the spiritual and physical work to integrate.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 PranaFlow Yoga Blog | Designed for Serenity</p>
+    </footer>
+
+</body>
+</html>
